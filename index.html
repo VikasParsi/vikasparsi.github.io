@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="refresh" content="3;url=https://vikasparsi.github.io/pocket-expense-manager-privacy-policy/">
+  <meta name="description" content="Redirecting to the official Privacy Policy of Pocket Expense Tracker & Budget.">
+  <title>Redirecting... | Pocket Expense Tracker &amp; Budget</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-color: #0b0f19;
+      --card-bg: rgba(22, 30, 49, 0.7);
+      --card-border: rgba(255, 255, 255, 0.08);
+      --text-color: #f0f6fc;
+      --text-muted: #8b949e;
+      --accent-color: #3dd68c;
+      --accent-glow: rgba(61, 214, 140, 0.15);
+      --accent-secondary: #58a6ff;
+      --font-family: 'Outfit', 'DM Sans', sans-serif;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-color);
+      color: var(--text-color);
+      font-family: var(--font-family);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 100vh;
+      overflow: hidden;
+      position: relative;
+    }
+
+    /* Ambient background glows */
+    body::before {
+      content: '';
+      position: absolute;
+      width: 300px;
+      height: 300px;
+      top: 15%;
+      left: 15%;
+      background: radial-gradient(circle, rgba(61, 214, 140, 0.12) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body::after {
+      content: '';
+      position: absolute;
+      width: 400px;
+      height: 400px;
+      bottom: 15%;
+      right: 10%;
+      background: radial-gradient(circle, rgba(88, 166, 255, 0.08) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      z-index: 10;
+    }
+
+    .redirect-card {
+      background: var(--card-bg);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid var(--card-border);
+      border-radius: 24px;
+      padding: 40px 32px;
+      max-width: 480px;
+      width: 100%;
+      text-align: center;
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 
+                  inset 0 1px 0 rgba(255, 255, 255, 0.1);
+      transform: translateY(0);
+      animation: floatCard 6s ease-in-out infinite;
+    }
+
+    @keyframes floatCard {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .icon-container {
+      width: 72px;
+      height: 72px;
+      background: rgba(61, 214, 140, 0.1);
+      border: 1px solid rgba(61, 214, 140, 0.3);
+      border-radius: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 24px;
+      position: relative;
+      box-shadow: 0 0 20px var(--accent-glow);
+    }
+
+    .icon-container span {
+      font-size: 32px;
+      animation: spinGear 3s linear infinite;
+    }
+
+    @keyframes spinGear {
+      0% { transform: rotate(0deg); }
+      100% { transform: rotate(360deg); }
+    }
+
+    h1 {
+      font-size: 24px;
+      font-weight: 700;
+      margin-bottom: 8px;
+      letter-spacing: -0.02em;
+    }
+
+    h1 em {
+      font-style: normal;
+      color: var(--accent-color);
+      text-shadow: 0 0 10px rgba(61, 214, 140, 0.2);
+    }
+
+    .status-text {
+      color: var(--text-muted);
+      font-size: 15px;
+      margin-bottom: 24px;
+      font-weight: 400;
+    }
+
+    /* Progress bar */
+    .progress-track {
+      width: 100%;
+      height: 4px;
+      background: rgba(255, 255, 255, 0.05);
+      border-radius: 2px;
+      margin-bottom: 32px;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .progress-bar {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent-color), var(--accent-secondary));
+      width: 0%;
+      border-radius: 2px;
+      animation: progressAnim 3s linear forwards;
+    }
+
+    @keyframes progressAnim {
+      0% { width: 0%; }
+      100% { width: 100%; }
+    }
+
+    .btn-redirect {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      background: linear-gradient(135deg, var(--accent-color), #2cb574);
+      color: #0b0f19;
+      font-weight: 600;
+      text-decoration: none;
+      padding: 14px 28px;
+      border-radius: 12px;
+      font-size: 14px;
+      transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      box-shadow: 0 8px 16px rgba(61, 214, 140, 0.2);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      cursor: pointer;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-redirect::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -150%;
+      width: 100%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+      transform: skewX(-20deg);
+      transition: all 0.75s ease;
+    }
+
+    .btn-redirect:hover::before {
+      left: 150%;
+      transition: all 0.75s ease;
+    }
+
+    .btn-redirect:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 20px rgba(61, 214, 140, 0.3);
+      background: linear-gradient(135deg, #46e095, #35cd83);
+    }
+
+    .btn-redirect:active {
+      transform: translateY(0);
+    }
+
+    .countdown-text {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 16px;
+    }
+
+    .countdown-num {
+      color: var(--accent-secondary);
+      font-weight: 600;
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px;
+      color: var(--text-muted);
+      font-size: 12px;
+      border-top: 1px solid rgba(255, 255, 255, 0.03);
+      background: rgba(11, 15, 25, 0.8);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      z-index: 10;
+    }
+
+    footer strong {
+      color: var(--text-color);
+    }
+  </style>
+</head>
+<body>
+
+  <main>
+    <section class="redirect-card">
+      <div class="icon-container">
+        <span>🔄</span>
+      </div>
+      <h1 id="main-heading">Pocket Expense Tracker <em>&amp; Budget</em></h1>
+      <p class="status-text">Redirecting you to our official Privacy Policy...</p>
+      
+      <div class="progress-track">
+        <div class="progress-bar"></div>
+      </div>
+      
+      <a href="https://vikasparsi.github.io/pocket-expense-manager-privacy-policy/" 
+         id="btn-redirect" 
+         class="btn-redirect">
+        Go to Privacy Policy &rarr;
+      </a>
+      
+      <p class="countdown-text">
+        Auto-redirecting in <span id="countdown" class="countdown-num">3</span> seconds
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 <strong>Pocket Expense Tracker &amp; Budget</strong>. All rights reserved.</p>
+  </footer>
+
+  <script>
+    const targetUrl = "https://vikasparsi.github.io/pocket-expense-manager-privacy-policy/";
+    let secondsLeft = 3;
+    const countdownEl = document.getElementById("countdown");
+
+    // Smooth instant redirection with fallback countdown
+    const timer = setInterval(() => {
+      secondsLeft--;
+      if (countdownEl) {
+        countdownEl.textContent = secondsLeft;
+      }
+      if (secondsLeft <= 0) {
+        clearInterval(timer);
+        window.location.replace(targetUrl);
+      }
+    }, 1000);
+
+    // Try to trigger instant redirect programmatically right away,
+    // but keep the visual countdown in case the browser blocks it or the user wants to watch it.
+    // Setting a slight timeout to let the beautiful page layout load.
+    setTimeout(() => {
+      window.location.replace(targetUrl);
+    }, 3000);
+  </script>
+</body>
+</html>
